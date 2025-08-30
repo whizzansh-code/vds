@@ -1,0 +1,235 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Digital Jan Seva Kendra</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <style>
+    html { scroll-behavior: smooth; }
+    .floating-whatsapp {
+      position: fixed; bottom: 20px; right: 20px; z-index: 50;
+    }
+  </style>
+</head>
+<body class="bg-gray-100 text-gray-800">
+  <!-- Navbar -->
+  <header class="bg-blue-900 text-white fixed w-full top-0 z-40">
+    <div class="container mx-auto flex justify-between items-center p-4">
+      <h1 class="text-xl font-bold">📑 Digital Jan Seva Kendra</h1>
+      <nav class="space-x-4">
+        <a href="index.html#home" class="hover:text-yellow-300">Home</a>
+        <a href="index.html#services" class="hover:text-yellow-300">Services</a>
+        <a href="index.html#facilities" class="hover:text-yellow-300">Facilities</a>
+        <a href="library.html" class="hover:text-yellow-300">Digital Library</a>
+        <a href="index.html#gallery" class="hover:text-yellow-300">Gallery</a>
+        <a href="index.html#contact" class="hover:text-yellow-300">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="h-screen flex items-center justify-center bg-cover bg-center" style="background-image:url('hero.jpg')">
+    <div class="bg-black bg-opacity-50 p-10 rounded-xl text-center text-white">
+      <h2 class="text-4xl font-bold mb-4">Welcome to Digital Jan Seva Kendra</h2>
+      <p class="text-lg">Your trusted center for government services, digital facilities, and social welfare schemes.</p>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="py-20 container mx-auto">
+    <h3 class="text-3xl font-bold text-center mb-10">Our Services</h3>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="bg-white shadow p-6 rounded-lg">Scholarship Application</div>
+      <div class="bg-white shadow p-6 rounded-lg">Ration Card Application</div>
+      <div class="bg-white shadow p-6 rounded-lg">Family ID / Parivar Pehchan</div>
+      <div class="bg-white shadow p-6 rounded-lg">Marriage Assistance Scheme</div>
+      <div class="bg-white shadow p-6 rounded-lg">Pension Yojana</div>
+      <div class="bg-white shadow p-6 rounded-lg">Other Digital & Govt. Services</div>
+    </div>
+  </section>
+
+  <!-- Facilities Section -->
+  <section id="facilities" class="py-20 bg-gray-200">
+    <div class="container mx-auto">
+      <h3 class="text-3xl font-bold text-center mb-10">Facilities at Our Center</h3>
+      <ul class="grid md:grid-cols-2 gap-6 text-lg">
+        <li>✔️ Air Conditioned Workspace</li>
+        <li>✔️ Free Wi-Fi Facility</li>
+        <li>✔️ CCTV Security</li>
+        <li>✔️ Pure Drinking Water</li>
+        <li>✔️ Mobile & Laptop Charging Points</li>
+        <li>✔️ Comfortable Seating</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Digital Library Section -->
+  <section id="library" class="py-20 container mx-auto">
+    <h3 class="text-3xl font-bold text-center mb-6">📚 Digital Library</h3>
+    <div class="bg-white shadow-lg rounded-xl p-10 text-center">
+      <p class="text-lg mb-6">Our Digital Library is a peaceful, air-conditioned space where 100+ students study daily. Click below to explore full details and register for membership.</p>
+      <a href="library.html" class="bg-blue-700 text-white px-6 py-3 rounded-lg">Learn More</a>
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+  <section id="gallery" class="py-20 bg-gray-200">
+    <div class="container mx-auto">
+      <h3 class="text-3xl font-bold text-center mb-10">Gallery</h3>
+      <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+        <img src="gallery1.jpg" class="rounded-lg shadow" alt="Gallery Image 1">
+        <img src="gallery2.jpg" class="rounded-lg shadow" alt="Gallery Image 2">
+        <img src="gallery3.jpg" class="rounded-lg shadow" alt="Gallery Image 3">
+        <img src="gallery4.jpg" class="rounded-lg shadow" alt="Gallery Image 4">
+        <img src="gallery5.jpg" class="rounded-lg shadow" alt="Gallery Image 5">
+        <img src="gallery6.jpg" class="rounded-lg shadow" alt="Gallery Image 6">
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-20 container mx-auto">
+    <h3 class="text-3xl font-bold text-center mb-10">Contact Us</h3>
+    <form id="contactForm" class="max-w-xl mx-auto bg-white shadow-lg rounded-lg p-8 space-y-4">
+      <input type="text" placeholder="Your Name" class="w-full border p-2 rounded" required>
+      <input type="tel" placeholder="Phone Number" class="w-full border p-2 rounded" required>
+      <select class="w-full border p-2 rounded">
+        <option>Select Service</option>
+        <option>Scholarship</option>
+        <option>Ration Card</option>
+        <option>Family ID</option>
+        <option>Marriage Scheme</option>
+        <option>Pension</option>
+        <option>Library Membership</option>
+        <option>Other</option>
+      </select>
+      <textarea placeholder="Your Message" class="w-full border p-2 rounded"></textarea>
+      <button type="submit" class="bg-blue-700 text-white px-4 py-2 rounded">Send via WhatsApp</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-blue-900 text-white text-center py-6">
+    <p>© 2025 Digital Jan Seva Kendra | All Rights Reserved</p>
+  </footer>
+
+  <!-- WhatsApp Floating Button -->
+  <a href="https://wa.me/919450264566" target="_blank" class="floating-whatsapp">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" class="w-14 h-14">
+  </a>
+
+  <!-- Scripts -->
+  <script>
+    document.getElementById('contactForm').addEventListener('submit', function(e){
+      e.preventDefault();
+      let name = this.querySelector('input[type=text]').value;
+      let phone = this.querySelector('input[type=tel]').value;
+      let service = this.querySelector('select').value;
+      let message = this.querySelector('textarea').value;
+      let url = `https://wa.me/919450264566?text=Hello, my name is ${name}. My number is ${phone}. I want to apply for: ${service}. Message: ${message}`;
+      window.open(url, '_blank');
+    });
+  </script>
+</body>
+</html>
+
+
+<!-- library.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Digital Library - Jan Seva Kendra</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <style>
+    .floating-whatsapp { position: fixed; bottom: 20px; right: 20px; z-index: 50; }
+  </style>
+</head>
+<body class="bg-gray-100 text-gray-800">
+  <!-- Navbar -->
+  <header class="bg-blue-900 text-white fixed w-full top-0 z-40">
+    <div class="container mx-auto flex justify-between items-center p-4">
+      <h1 class="text-xl font-bold">📚 Digital Library</h1>
+      <nav class="space-x-4">
+        <a href="index.html#home" class="hover:text-yellow-300">Home</a>
+        <a href="index.html#services" class="hover:text-yellow-300">Services</a>
+        <a href="index.html#facilities" class="hover:text-yellow-300">Facilities</a>
+        <a href="library.html" class="hover:text-yellow-300">Digital Library</a>
+        <a href="index.html#gallery" class="hover:text-yellow-300">Gallery</a>
+        <a href="index.html#contact" class="hover:text-yellow-300">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="container mx-auto py-24">
+    <h2 class="text-3xl font-bold text-center mb-8">About Our Library</h2>
+    <p class="max-w-3xl mx-auto text-lg mb-8 text-center">Our Digital Library provides a peaceful, air-conditioned environment for study and learning. With seating capacity for 100+ students, it has become a hub for aspirants and learners in the region.</p>
+    <ul class="max-w-2xl mx-auto space-y-2 text-lg">
+      <li>✔️ Air-conditioned Library with Calm Atmosphere</li>
+      <li>✔️ 100+ Students Study Daily</li>
+      <li>✔️ Secured with CCTV Camera</li>
+      <li>✔️ Free Wi-Fi Internet Access</li>
+      <li>✔️ R.O. Drinking Water</li>
+      <li>✔️ Newspapers (Hindi & English)</li>
+      <li>✔️ Charging Points for Mobiles & Laptops</li>
+      <li>✔️ Personal Study Counters with Comfortable Seating</li>
+      <li>✔️ 24/7 Open</li>
+    </ul>
+    <div class="text-center mt-8">
+      <a href="index.html#home" class="bg-gray-700 text-white px-6 py-3 rounded">← Back to Jan Seva Kendra</a>
+    </div>
+  </section>
+
+  <section class="bg-white py-12">
+    <div class="container mx-auto">
+      <h2 class="text-3xl font-bold text-center mb-8">Membership Registration</h2>
+      <form action="https://formsubmit.co/vjansewakendra@gmail.com" method="POST" id="libraryForm" class="max-w-xl mx-auto bg-gray-50 shadow-lg rounded-lg p-8 space-y-4">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_template" value="table">
+
+        <input type="text" name="Name" placeholder="Full Name" class="w-full border p-2 rounded" required>
+        <input type="tel" name="Mobile" placeholder="Mobile Number" class="w-full border p-2 rounded" required>
+        <input type="email" name="Email" placeholder="Email Address" class="w-full border p-2 rounded" required>
+        <input type="text" name="Course" placeholder="Course / Exam Preparing For" class="w-full border p-2 rounded">
+
+        <select name="Plan" class="w-full border p-2 rounded">
+          <option value="">Select Membership Plan</option>
+          <option>Weekly</option>
+          <option>Monthly</option>
+          <option>Yearly</option>
+        </select>
+
+        <textarea name="Message" placeholder="Additional Message" class="w-full border p-2 rounded"></textarea>
+
+        <button type="submit" class="bg-blue-700 text-white px-4 py-2 rounded w-full">Register</button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="bg-blue-900 text-white text-center py-6">
+    <p>© 2025 Digital Jan Seva Kendra | All Rights Reserved</p>
+  </footer>
+
+  <!-- WhatsApp Floating Button -->
+  <a href="https://wa.me/919450264566" target="_blank" class="floating-whatsapp">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" class="w-14 h-14">
+  </a>
+
+  <!-- WhatsApp integration -->
+  <script>
+    document.getElementById('libraryForm').addEventListener('submit', function(e){
+      let name = this.querySelector('input[name=Name]').value;
+      let mobile = this.querySelector('input[name=Mobile]').value;
+      let email = this.querySelector('input[name=Email]').value;
+      let course = this.querySelector('input[name=Course]').value;
+      let plan = this.querySelector('select[name=Plan]').value;
+      let message = this.querySelector('textarea[name=Message]').value;
+      let url = `https://wa.me/919450264566?text=Hello, I want Library Membership. Name: ${name}, Mobile: ${mobile}, Email: ${email}, Course: ${course}, Plan: ${plan}, Message: ${message}`;
+      setTimeout(()=>{ window.open(url, '_blank'); }, 500);
+    });
+  </script>
+</body>
+</html>

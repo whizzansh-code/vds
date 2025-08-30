@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Digital Jan Seva Kendra And Digital Library – One Page</title>
+  <meta name="description" content="Digital Jan Seva Kendra – Govt schemes, citizen services, and e‑governance assistance." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <style>
+    :root{
+      --bg:#0f172a;          /* slate-900 */
+      --card:#111827;         /* gray-900 */
+      --muted:#9ca3af;        /* gray-400 */
+      --text:#e5e7eb;         /* gray-200 */
+      --brand:#16a34a;        /* green-600 */
+      --brand-2:#22c55e;      /* green-500 */
+      --accent:#f59e0b;       /* amber-500 */
+      --danger:#ef4444;       /* red-500 */
+      --ring: rgba(34,197,94,.35);
+      --radius: 16px;
+      --shadow: 0 10px 30px rgba(0,0,0,.4);
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,"Helvetica Neue",Arial;color:var(--text);background:linear-gradient(180deg,#0b1224 0%, #0f172a 40%, #0b1224 100%);} 
+    a{color:inherit;text-decoration:none}
+    img{max-width:100%;display:block}
+    .container{width:min(1120px,92%);margin-inline:auto}
+    .btn{display:inline-flex;align-items:center;gap:.6rem;border:none;background:var(--brand);color:#fff;padding:.9rem 1.1rem;border-radius:12px;font-weight:700;cursor:pointer;transition:.2s;box-shadow:0 6px 18px rgba(34,197,94,.25)}
+    .btn:hover{transform:translateY(-1px);background:var(--brand-2)}
+    .btn.secondary{background:#1f2937;box-shadow:none}
+    .btn.secondary:hover{background:#374151}
+    .tag{display:inline-block;background:#0b1224;border:1px solid #1f2937;color:var(--muted);padding:.35rem .6rem;border-radius:999px;font-size:.8rem}
+    .glass{background:rgba(255,255,255,.04);backdrop-filter: blur(6px);border:1px solid rgba(255,255,255,.08)}
+
+    /* NAV */
+    .nav{position:sticky;top:0;z-index:1000;background:rgba(11,18,36,.8);border-bottom:1px solid rgba(255,255,255,.08);backdrop-filter: blur(10px)}
+    .nav-wrap{display:flex;align-items:center;justify-content:space-between;padding:.8rem 0}
+    .brand{display:flex;align-items:center;gap:.8rem}
+    .brand img{width:40px;height:40px;border-radius:9px}
+    .brand h1{font-size:1.05rem;margin:0;font-weight:800;letter-spacing:.2px}
+    .nav ul{display:flex;gap:1.2rem;list-style:none;padding:0;margin:0}
+    .nav a{padding:.5rem .7rem;border-radius:10px;color:#d1d5db}
+    .nav a.active,.nav a:hover{background:#111827;color:#fff}
+
+    /* HERO */
+    .hero{padding:72px 0 40px;position:relative;overflow:hidden}
+    .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center}
+    .hero h2{font-size:clamp(28px,4vw,44px);line-height:1.1;margin:0 0 .6rem;font-weight:900}
+    .hero p{color:#cbd5e1;margin:.3rem 0 1.2rem;font-size:1.05rem}
+    .kpi{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1rem}
+    .kpi .card{padding:1rem;border-radius:16px;background:#0b1224;border:1px solid #1f2937;text-align:center}
+    .kpi .num{font-size:1.3rem;font-weight:800}
+    .hero .banner{border-radius:16px;overflow:hidden;box-shadow:var(--shadow);border:1px solid rgba(255,255,255,.08)}
+
+    /* SERVICES */
+    section{padding:64px 0}
+    .section-head{display:flex;align-items:end;justify-content:space-between;margin-bottom:22px}
+    .section-head h3{margin:0;font-size:clamp(22px,3vw,30px)}
+    .grid{display:grid;gap:1.1rem}
+    .grid.cards{grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+    .card{background:#0b1224;border:1px solid #1f2937;border-radius:var(--radius);padding:16px;box-shadow:0 1px 0 rgba(255,255,255,.04)}
+    .card .title{font-weight:700;margin:.3rem 0}
+    .card .desc{color:#9ca3af;font-size:.95rem}
+    .service-icon{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;background:#111827}
+
+    /* FACILITIES */
+    .facility{display:flex;gap:12px}
+    .facility i{font-size:1.05rem;color:var(--brand-2)}
+
+    /* GALLERY */
+    .gallery{grid-template-columns:repeat(auto-fit, minmax(220px,1fr))}
+    .gallery .gitem{border-radius:14px;overflow:hidden;aspect-ratio:4/3;border:1px solid #1f2937;position:relative;cursor:pointer}
+    .gallery .gitem:hover img{transform:scale(1.03)}
+    .gallery img{height:100%;width:100%;object-fit:cover;transition:transform .35s ease}
+
+    /* CONTACT */
+    form{display:grid;gap:12px}
+    .row{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+    input,select,textarea{width:100%;background:#0b1224;border:1px solid #1f2937;color:#e5e7eb;border-radius:12px;padding:.85rem .9rem;outline:none}
+    textarea{min-height:120px}
+    input:focus,select:focus,textarea:focus{border-color:var(--brand-2);box-shadow:0 0 0 4px var(--ring)}
+
+    /* FOOTER */
+    footer{padding:28px 0;border-top:1px solid rgba(255,255,255,.08);color:#9ca3af}
+
+    /* FLOATERS */
+    .float-whatsapp{position:fixed;right:18px;bottom:18px;z-index:1200}
+    .float-whatsapp a{display:inline-flex;align-items:center;gap:.6rem;background:#22c55e;color:#052e12;padding:.9rem 1rem;border-radius:999px;font-weight:800;box-shadow:0 14px 30px rgba(34,197,94,.35)}
+    .to-top{position:fixed;right:22px;bottom:86px;background:#111827;border:1px solid #1f2937;border-radius:999px;width:42px;height:42px;display:grid;place-items:center;color:#cbd5e1;cursor:pointer;opacity:0;pointer-events:none;transition:.2s;z-index:1200}
+    .to-top.show{opacity:1;pointer-events:auto}
+
+    /* LIGHTBOX */
+    .lightbox{position:fixed;inset:0;background:rgba(0,0,0,.8);display:none;align-items:center;justify-content:center;z-index:1500}
+    .lightbox.open{display:flex}
+    .lightbox img{max-width:min(100%,1000px);max-height:80vh;border-radius:16px;border:1px solid rgba(255,255,255,.2)}
+
+    @media (max-width: 900px){
+      .hero-grid{grid-template-columns:1fr}
+      .row{grid-template-columns:1fr}
+      .nav ul{display:none}
+    }
+  </style>
+</head>
+<body>
+  <!-- ======= NAV ======= -->
+  <nav class="nav">
+    <div class="container nav-wrap">
+      <div class="brand">
+        <!-- Replace with your logo if available -->
+        <img src="ChatGPT Image Aug 30, 2025, 02_27_04 PM.png" alt="logo"/>
+        <h1>Vishwakarma Digital Jan Seva Kendra And Digital Library</h1>
+      </div>
+      <ul>
+        <li><a class="active" href="#home">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#facilities">Facilities</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+         <li><a href="#digital library">Digital Library</a></li>
+
+      </ul>
+      <a class="btn" href="#contact"><i class="fa-solid fa-paper-plane"></i> Enquire Now</a>
+    </div>
+  </nav>
+
+  <!-- ======= HERO ======= -->
+  <header id="home" class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="tag">Citizen Services • Govt Schemes • Online Support</span>
+        <h2>One Window for <span style="color:var(--accent)">All Government & Citizen Services</span></h2>
+        <p>We help you apply for Family ID, Ration Card, Scholarship, Samuhik Vivaah Yojana, Parivarik Labh Yojana and many more. Safe, fast and paper‑less assistance.</p>
+        <div style="display:flex;gap:.8rem;flex-wrap:wrap">
+          <a class="btn" href="#services"><i class="fa-solid fa-list-check"></i> View Services</a>
+          <a class="btn secondary" href="#gallery"><i class="fa-regular fa-images"></i> Schemes Gallery</a>
+        </div>
+        <div class="kpi">
+          <div class="card"><div class="num" id="kpi1">0</div><div class="desc">Applications Processed</div></div>
+          <div class="card"><div class="num" id="kpi2">0</div><div class="desc">Happy Visitors</div></div>
+          <div class="card"><div class="num" id="kpi3">0</div><div class="desc">Schemes Covered</div></div>
+        </div>
+      </div>
+      <div class="banner">
+        <!-- HERO BANNER: replace src with your image (e.g. Family ID / Mukhyamantri Samuhik Vivaah) -->
+        <img src="ChatGPT Image Aug 30, 2025, 02_07_49 PM.png" alt="UP Govt Schemes Banner (replace)" />
+      </div>
+    </div>
+  </header>
+
+  <!-- ======= SERVICES ======= -->
+  <section id="services">
+    <div class="container">
+      <div class="section-head">
+        <h3>Our Popular Services</h3>
+        <div style="display:flex;gap:.6rem;align-items:center">
+          <input id="serviceSearch" placeholder="Search a service… (e.g. Ration, Scholarship)" style="width:280px" />
+          <span class="tag">Fast • Transparent • Affordable</span>
+        </div>
+      </div>
+      <div class="grid cards" id="serviceGrid">
+        <!-- Populated by JS from the SERVICES array -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= FACILITIES ======= -->
+  <section id="facilities">
+    <div class="container">
+      <div class="section-head">
+        <h3>Facilities at Our Centre</h3>
+        <span class="tag">Open 7 days • 24×7 Support</span>
+      </div>
+      <div class="grid cards">
+        <div class="card facility"><i class="fa-solid fa-wifi"></i><div><div class="title">Free High‑Speed Wi‑Fi</div><div class="desc">Complimentary access for learners and applicants.</div></div></div>
+        <div class="card facility"><i class="fa-solid fa-camera-cctv"></i><div><div class="title">CCTV Secured</div><div class="desc">Safe & monitored premises with surveillance.</div></div></div>
+        <div class="card facility"><i class="fa-solid fa-water"></i><div><div class="title">RO Drinking Water</div><div class="desc">Clean, hygienic RO mineral water for visitors.</div></div></div>
+        <div class="card facility"><i class="fa-solid fa-chair"></i><div><div class="title">Comfortable Seating</div><div class="desc">Individual counters with comfy chairs for seniors & women.</div></div></div>
+        <div class="card facility"><i class="fa-solid fa-newspaper"></i><div><div class="title">Hindi/English Newspapers</div><div class="desc">Daily newspapers & updates on govt schemes.</div></div></div>
+        <div class="card facility"><i class="fa-solid fa-bolt"></i><div><div class="title">Mobile/Laptop Charging</div><div class="desc">Charging points available across the hall.</div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= GALLERY (5–9 images space) ======= -->
+  <section id="gallery">
+    <div class="container">
+      <div class="section-head">
+        <h3>Schemes & Campaigns – Photo Gallery</h3>
+        <span class="tag">Add 5–9 images here</span>
+      </div>
+      <div class="grid gallery">
+        <!-- Replace src with your images. 5–9 slots below -->
+        <a class="gitem" href="/images/family-id.jpg"><img src="family id.jpeg" alt="Family ID – One Family One ID (replace)"></a>
+        <a class="gitem" href="/images/samuhik-vivah.jpg"><img src="samuhik vivah.jpeg" alt="Mukhyamantri Samuhik Vivaah (replace)"></a>
+        <a class="gitem" href="/images/library-facility.jpg"><img src="library.jpeg" alt="Digital Library Facility (replace)"></a>
+        <a class="gitem" href="/images/parivarik-labh.jpg"><img src="ayyay jaat.jpeg" alt="Rashtriya Parivarik Labh Yojana (replace)"></a>
+        <a class="gitem" href="/images/ration-card.jpg"><img src="passport.jpeg" alt="Ration Card Application (replace)"></a>
+        <!-- Optional extra images -->
+        <a class="gitem" href="/images/scholarship.jpg"><img src="banking.jpeg" alt="Scholarship Services (replace)"></a>
+        <a class="gitem" href="/images/ayushman.jpg"><img src="electricity bill.jpeg" alt="Ayushman Bharat (replace)"></a>
+        <a class="gitem" href="/images/adhar.jpg"><img src="railway.jpeg" alt="Aadhaar Update (replace)"></a>
+
+
+
+
+   <a class="gitem" href="/images/scholarship.jpg"><img src="banking.jpeg" alt="Scholarship Services (replace)"></a>
+        <a class="gitem" href="/images/ayushman.jpg"><img src="pension.jpeg" alt="Ayushman Bharat (replace)"></a>
+        <a class="gitem" href="/images/adhar.jpg"><img src="number plate.jpeg" alt="Aadhaar Update (replace)"></a>
+
+
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= CONTACT ======= -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-head">
+        <h3>Send us a Message</h3>
+        <span class="tag">Tell us which work you want to get done</span>
+      </div>
+      <div class="grid" style="grid-template-columns:1.1fr .9fr;gap:1.4rem">
+        <div class="card">
+          <form id="enquiryForm">
+            <div class="row">
+              <input required name="name" placeholder="Your Full Name" />
+              <input required name="phone" type="tel" placeholder="Mobile Number" />
+            </div>
+            <div class="row">
+              <select required name="service">
+                <option value="">Select Service</option>
+                <!-- options injected by JS to keep in sync with cards -->
+              </select>
+              <input name="pincode" placeholder="Area / Pincode (optional)" />
+            </div>
+            <textarea name="message" placeholder="Describe your requirement (documents available? preferred time?)"></textarea>
+            <div style="display:flex;gap:.6rem;flex-wrap:wrap">
+              <button type="submit" class="btn"><i class="fa-solid fa-paper-plane"></i> Submit Enquiry</button>
+              <button type="button" id="whatsappSend" class="btn secondary"><i class="fa-brands fa-whatsapp"></i> Send via WhatsApp</button>
+            </div>
+            <small class="desc">By submitting, you agree to be contacted on WhatsApp/phone for this query.</small>
+          </form>
+        </div>
+        <div class="card">
+          <div style="display:grid;gap:10px">
+            <div><div class="title">Address</div><div class="desc">Saryunagar, Akbarpur, Ambedkar Nagar, Uttar Pradesh</div></div>
+            <div><div class="title">Call</div><div class="desc"><a href="tel:+919450933977">+91 9450264566</a>, <a href="tel:+919450264566">+91 94502 64566</a></div></div>
+            <div><div class="title">Email</div><div class="desc"><a href="mailto:contact@vjskendra.in">vjansewakendra@gmail.com</a></div></div>
+            <div><div class="title">Timings</div><div class="desc">Mon–Sun, 8:00 AM – 8:00 PM</div></div>
+            <iframe title="Google Map" class="glass" style="width:100%;height:260px;border-radius:14px" src="https://maps.google.com/maps?q=Akbarpur%20Ambedkar%20Nagar&t=&z=13&ie=UTF8&iwloc=&output=embed"></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container" style="display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap">
+      <div>© <span id="year"></span> Vishwakarma Digital Jan Seva Kendra • All rights reserved.</div>
+      <div style="display:flex;gap:.8rem">
+        <a class="tag" href="#privacy">Privacy</a>
+        <a class="tag" href="#terms">Terms</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ======= FLOATERS ======= -->
+  <div class="to-top" id="toTop" title="Back to Top"><i class="fa-solid fa-arrow-up"></i></div>
+  <div class="float-whatsapp" title="Chat on WhatsApp">
+    <!-- Replace the phone number with yours (without +). Example: 919450933977 -->
+    <a id="waFloat" href="https://wa.me/919450264566" target="_blank" rel="noopener">
+      <i class="fa-brands fa-whatsapp"></i> WhatsApp
+    </a>
+  </div>
+
+  <!-- ======= LIGHTBOX ======= -->
+  <div class="lightbox" id="lightbox"><img src="" alt="Preview"></div>
+
+<script>
+  // ========= CONFIG =========
+  const WHATSAPP_NUMBER = '919450264566'; // change to your WhatsApp number
+
+  // Master Services List (kept single source of truth)
+  const SERVICES = [
+    { icon:'fa-id-card', title:'Family ID (एक परिवार एक पहचान)', desc:'Create/Update Family ID and link members.' },
+    { icon:'fa-bowl-food', title:'Ration Card (APL/BPL)', desc:'New/duplicate card, add/remove members.' },
+    { icon:'fa-graduation-cap', title:'Scholarship (छात्रवृत्ति)', desc:'Fresh/Renewal, corrections, document upload.' },
+    { icon:'fa-people-group', title:'Mukhyamantri Samuhik Vivaah', desc:'Online registration & document assistance.' },
+    { icon:'fa-heart-circle-bolt', title:'Rashtriya Parivarik Labh', desc:'₹30,000 financial help – application support.' },
+    { icon:'fa-hospital-user', title:'Ayushman Bharat – PMJAY', desc:'E-card generation, eligibility & claim support.' },
+    { icon:'fa-fingerprint', title:'Aadhaar Update/Print', desc:'Mobile update, address, date of birth, PVC.' },
+    { icon:'fa-briefcase', title:'Employment/Apprenticeship', desc:'Registration for job cards & apprentices.' },
+    { icon:'fa-file-signature', title:'PAN Services', desc:'NSDL/UTI PAN apply, correction & e-PAN.' },
+    { icon:'fa-university', title:'Banking/AEPS/Insurance', desc:'Cash withdraw/deposit, account opening, LIC.' }
+
+  ];
+
+  // ========= UTIL =========
+  const $ = (sel, ctx=document) => ctx.querySelector(sel);
+  const $$ = (sel, ctx=document) => Array.from(ctx.querySelectorAll(sel));
+
+  // YEAR
+  $('#year').textContent = new Date().getFullYear();
+
+  // KPI Counters (fun animation)
+  const counters = [
+    { el: $('#kpi1'), max: 3500 },
+    { el: $('#kpi2'), max: 2800 },
+    { el: $('#kpi3'), max: SERVICES.length }
+  ];
+  const animateCounters = () => counters.forEach(c => {
+    const step = Math.max(1, Math.round(c.max/120));
+    let n = 0; const t = setInterval(()=>{ n+=step; c.el.textContent = n>c.max? c.max : n; if(n>=c.max) clearInterval(t); }, 15);
+  });
+  window.addEventListener('load', animateCounters);
+
+  // Build service cards & dropdown
+  const grid = $('#serviceGrid');
+  const select = document.querySelector('select[name="service"]');
+  SERVICES.forEach(s => {
+    // Card
+    const card = document.createElement('div');
+    card.className = 'card';
+    card.innerHTML = `
+      <div class="service-icon"><i class="fa-solid ${s.icon}"></i></div>
+      <div class="title">${s.title}</div>
+      <div class="desc">${s.desc}</div>
+      <div style="margin-top:.7rem"><a class="btn secondary" href="#contact" data-enquire="${s.title}"><i class="fa-regular fa-paper-plane"></i> Enquire</a></div>
+    `;
+    grid.appendChild(card);
+    // Dropdown option
+    const opt = document.createElement('option');
+    opt.value = s.title; opt.textContent = s.title; select.appendChild(opt);
+  });
+
+  // Service search filter
+  $('#serviceSearch').addEventListener('input', (e)=>{
+    const q = e.target.value.toLowerCase();
+    $$('#serviceGrid .card').forEach(card=>{
+      const txt = card.textContent.toLowerCase();
+      card.style.display = txt.includes(q) ? '' : 'none';
+    });
+  });
+
+  // Enquire buttons preselect service
+  grid.addEventListener('click', (e)=>{
+    const btn = e.target.closest('[data-enquire]');
+    if(!btn) return;
+    select.value = btn.getAttribute('data-enquire');
+  });
+
+  // Back to top
+  const toTop = $('#toTop');
+  window.addEventListener('scroll', ()=>{
+    toTop.classList.toggle('show', window.scrollY>500);
+  });
+  toTop.addEventListener('click', ()=> window.scrollTo({top:0,behavior:'smooth'}));
+
+  // Lightbox for gallery
+  const lb = $('#lightbox'); const lbImg = lb.querySelector('img');
+  $$('#gallery .gitem').forEach(a=>{
+    a.addEventListener('click', (e)=>{
+      e.preventDefault(); lbImg.src = a.getAttribute('href'); lb.classList.add('open');
+    });
+  });
+  lb.addEventListener('click', ()=> lb.classList.remove('open'));
+
+  // Form: Submit (no backend) + Send to WhatsApp
+  function buildWAtext(data){
+    return `Hello Jan Seva Kendra,%0A%0AName: ${encodeURIComponent(data.name)}%0AMobile: ${encodeURIComponent(data.phone)}%0AService: ${encodeURIComponent(data.service)}%0AArea/Pincode: ${encodeURIComponent(data.pincode||'N/A')}%0ARequest: ${encodeURIComponent(data.message||'-')}`;
+  }
+
+  function getFormData(){
+    const fd = new FormData($('#enquiryForm'));
+    const data = Object.fromEntries(fd.entries());
+    return data;
+  }
+
+  $('#enquiryForm').addEventListener('submit', (e)=>{
+    e.preventDefault();
+    const data = getFormData();
+    // Store locally as fallback (acts like a simple inbox on this device)
+    const inbox = JSON.parse(localStorage.getItem('vjsk_enquiries')||'[]');
+    inbox.push({...data, ts: Date.now()});
+    localStorage.setItem('vjsk_enquiries', JSON.stringify(inbox));
+    alert('Thanks! Your enquiry has been noted. We will contact you shortly.');
+    // Also open WhatsApp message automatically
+    const wa = `https://wa.me/${WHATSAPP_NUMBER}?text=${buildWAtext(data)}`;
+    window.open(wa, '_blank');
+    e.target.reset();
+  });
+
+  $('#whatsappSend').addEventListener('click', ()=>{
+    const data = getFormData();
+    if(!data.name || !data.phone || !data.service){
+      alert('Please fill Name, Mobile and select a Service first.'); return;
+    }
+    const wa = `https://wa.me/${WHATSAPP_NUMBER}?text=${buildWAtext(data)}`;
+    window.open(wa, '_blank');
+  });
+
+  // Keep floating WA consistent with config
+  $('#waFloat').href = `https://wa.me/${WHATSAPP_NUMBER}`;
+</script>
+</body>
+</html>
+
+  <!-- ======= DIGITAL LIBRARY ======= -->
+  
